@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gumroad Fee Calculator AU (2026) — AUD Profit &amp; Break-Even</title>
+  <meta name="description" content="Free 2026 Gumroad seller fee calculator for Australia (AUD). Calculate net profit, margin %, GST reserve, break-even price, and BEP ROAS instantly in your browser.">
+  <link rel="canonical" href="https://superty-test.github.io/ecomfeedb/gumroad-fee-calculator-au.html">
+  <meta property="og:title" content="Gumroad Fee Calculator AU (2026) — AUD Profit &amp; Break-Even">
+  <meta property="og:description" content="Free 2026 Gumroad seller fee calculator for Australia (AUD). Calculate net profit, margin %, GST reserve, break-even price, and BEP ROAS instantly in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://superty-test.github.io/ecomfeedb/gumroad-fee-calculator-au.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="./style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Gumroad Fee Calculator (Australia)","url":"https://superty-test.github.io/ecomfeedb/gumroad-fee-calculator-au.html","applicationCategory":"FinanceApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","description":"Free 2026 Gumroad seller fee calculator for Australia (AUD). Calculate net profit, margin %, GST reserve, break-even price, and BEP ROAS instantly in your browser.","offers":{"@type":"Offer","price":"0","priceCurrency":"AUD"},"dateModified":"2026-12-18"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between Gumroad Direct and Discover fees in 2026?","acceptedAnswer":{"@type":"Answer","text":"Direct sales via your own link charge 10% + $0.50 USD equivalent (A$0.78) PLUS card processing (~2.9% + A$0.45). Gumroad Discover marketplace sales charge a flat 30% with all payment processing included."}},{"@type":"Question","name":"Does Gumroad drop below 10% for high-volume creators?","acceptedAnswer":{"@type":"Answer","text":"Yes. When your paid direct sales surpass $20,000 USD in a single calendar month, Gumroad lowers the percentage fee on subsequent direct sales that month to 5% + $0.50 (plus payment processing). It resets on the 1st of each month."}},{"@type":"Question","name":"Why does the GST toggle default to OFF on Gumroad?","acceptedAnswer":{"@type":"Answer","text":"Gumroad acts as your global Merchant of Record, automatically calculating, collecting, and remitting VAT, GST, and US sales tax on top of your list price. Toggle it ON only if you intentionally absorb buyer taxes inside a tax-inclusive price."}}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./index.html">
+      <span class="brand-mark">EF</span>
+      <span>EcomFeeDB</span>
+      <span class="brand-badge">2026</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="./index.html">All 36 Calculators</a>
+      <a class="hide-sm" href="./index.html#compare">Fee Matrix</a>
+      <a href="./about.html">Methodology &amp; Disclaimer</a>
+      <button type="button" id="theme-toggle" class="theme-btn" aria-label="Toggle color theme">Dark Mode</button>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="./index.html">EcomFeeDB</a>
+      <span>/</span>
+      <a href="./index.html#group-gumroad">Gumroad</a>
+      <span>/</span>
+      <span aria-current="page">Australia (AUD)</span>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-meta">
+        <span class="pill pill-gumroad">Gumroad</span>
+        <span class="pill">AU · AUD (A$)</span>
+        <span class="pill pill-accent">Updated Dec 2026</span>
+        <span class="pill pill-profit">Client-Side Only</span>
+      </div>
+      <h1>Gumroad Fee Calculator – Australia (AUD)</h1>
+      <p class="lead">Estimate your true take-home profit selling on Gumroad in Australia (AUD). This calculator embeds 2026 fee rates — Gumroad operates as a global Merchant of Record, automatically collecting and remitting VAT/GST/sales tax on top of your price (so VAT reserve defaults OFF here). Direct sales charge 10% + $0.50 USD eq PLUS card processing (~2.9% + $0.30 eq). Discover marketplace sales charge a flat 30% with ALL processing included. High-volume sellers crossing $20,000/month in direct sales drop to 5% + $0.50 on subsequent sales that month.</p>
+    </section>
+
+    <section class="calc-grid" aria-label="Interactive fee calculator">
+      <form id="calc-form" class="card" novalidate>
+        <div class="section-label">Order Revenue (AUD)</div>
+        <div class="field-grid">
+          <div class="field">
+            <label for="in-sale-price">Item Sale Price</label>
+            <div class="input-wrap">
+              <span class="input-prefix">A$</span>
+              <input type="number" id="in-sale-price" class="has-prefix" value="45" min="0" step="0.01">
+            </div>
+          </div>
+          <div class="field">
+            <label for="in-shipping-charged">Shipping Charged to Buyer</label>
+            <div class="input-wrap">
+              <span class="input-prefix">A$</span>
+              <input type="number" id="in-shipping-charged" class="has-prefix" value="0" min="0" step="0.01">
+            </div>
+          </div>
+        </div>
+
+        <div class="section-label">Unit Costs &amp; Acquisition</div>
+        <div class="field-grid">
+          <div class="field">
+            <label for="in-cogs">Product COGS / Materials</label>
+            <div class="input-wrap">
+              <span class="input-prefix">A$</span>
+              <input type="number" id="in-cogs" class="has-prefix" value="0" min="0" step="0.01">
+            </div>
+          </div>
+          <div class="field">
+            <label for="in-shipping-cost">Actual Shipping &amp; Packaging</label>
+            <div class="input-wrap">
+              <span class="input-prefix">A$</span>
+              <input type="number" id="in-shipping-cost" class="has-prefix" value="0" min="0" step="0.01">
+            </div>
+          </div>
+          <div class="field">
+            <label for="in-ad-spend">Ad Spend per Order (CPA)</label>
+            <div class="input-wrap">
+              <span class="input-prefix">A$</span>
+              <input type="number" id="in-ad-spend" class="has-prefix" value="4.5" min="0" step="0.01">
+            </div>
+          </div>
+          <div class="field">
+            <label for="in-refund-rate">Refund / Return Reserve</label>
+            <div class="input-wrap">
+              <input type="number" id="in-refund-rate" class="has-suffix" value="2" min="0" max="50" step="0.5">
+              <span class="input-suffix">%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-label">Tax Reserve (GST)</div>
+        <div class="toggle-row">
+          <div class="toggle-info">
+            <span class="toggle-title">Include GST Reserve</span>
+            <span class="toggle-desc">Extracts tax-inclusive GST from gross order revenue</span>
+          </div>
+          <label class="switch" aria-label="Toggle tax reserve">
+            <input type="checkbox" id="in-vat-toggle">
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div id="vat-rate-wrap" class="field" style="margin-top:10px;">
+          <label for="in-vat-rate">GST Rate (%)</label>
+          <div class="input-wrap">
+            <input type="number" id="in-vat-rate" class="has-suffix" value="10" min="0" max="35" step="0.25">
+            <span class="input-suffix">%</span>
+          </div>
+          <span class="field-hint">Standard 10% Goods and Services Tax (GST-inclusive)</span>
+        </div>
+
+        <div class="section-label">Gumroad Sales Channel</div>
+<div class="segmented" role="radiogroup" aria-label="Gumroad sales channel">
+  <div class="seg-option">
+    <input type="radio" name="gumroadMode" id="gumroad-direct" value="direct" checked>
+    <label for="gumroad-direct">
+      <span class="seg-title">Direct Link Sale</span>
+      <span class="seg-sub">10% + A$0.78 + processing</span>
+    </label>
+  </div>
+  <div class="seg-option">
+    <input type="radio" name="gumroadMode" id="gumroad-discover" value="discover">
+    <label for="gumroad-discover">
+      <span class="seg-title">Gumroad Discover</span>
+      <span class="seg-sub">30% flat (processing incl.)</span>
+    </label>
+  </div>
+</div>
+
+        <div class="action-row">
+          <button type="button" id="btn-copy" class="btn btn-primary">Copy Summary</button>
+          <button type="button" id="btn-reset" class="btn">Reset Defaults</button>
+        </div>
+      </form>
+
+      <div class="results-sticky">
+        <div class="card">
+          <div id="kpi-hero" class="kpi-hero">
+            <div>
+              <div class="kpi-hero-label">Net Profit per Sale</div>
+              <div id="kpi-net-profit" class="kpi-hero-value tabular">-</div>
+            </div>
+            <div class="margin-badge">
+              <div id="kpi-net-margin" class="margin-badge-val tabular">-</div>
+              <div class="margin-badge-lbl">Net Margin</div>
+            </div>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">Total Marketplace Fees</div>
+              <div id="kpi-mkt-fees" class="kpi-tile-val tabular">-</div>
+            </div>
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">Payment Processing</div>
+              <div id="kpi-proc-fees" class="kpi-tile-val tabular">-</div>
+            </div>
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">GST Reserve</div>
+              <div id="kpi-vat-reserve" class="kpi-tile-val tabular">-</div>
+            </div>
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">Break-Even Item Price</div>
+              <div id="kpi-bep-price" class="kpi-tile-val tabular">-</div>
+            </div>
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">Break-Even ROAS (BEP)</div>
+              <div id="kpi-bep-roas" class="kpi-tile-val tabular">-</div>
+            </div>
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">Max Allowable CPA</div>
+              <div id="kpi-max-cpa" class="kpi-tile-val tabular">-</div>
+            </div>
+          </div>
+
+          <div class="chart-wrap" aria-label="Revenue breakdown bar chart">
+            <svg id="breakdown-svg" class="chart-svg" viewBox="0 0 1000 28" preserveAspectRatio="none" role="img" aria-label="Visual breakdown of costs, fees, taxes, ads, and net profit"></svg>
+            <div class="chart-legend">
+              <div class="legend-item"><span class="legend-left"><span class="dot dot-cost"></span>COGS &amp; Shipping</span><strong id="leg-cost" class="tabular">-</strong></div>
+              <div class="legend-item"><span class="legend-left"><span class="dot dot-fee"></span>Fees &amp; Processing</span><strong id="leg-fee" class="tabular">-</strong></div>
+              <div class="legend-item"><span class="legend-left"><span class="dot dot-tax"></span>GST Reserve</span><strong id="leg-tax" class="tabular">-</strong></div>
+              <div class="legend-item"><span class="legend-left"><span class="dot dot-ad"></span>Ads &amp; Refunds</span><strong id="leg-ad" class="tabular">-</strong></div>
+              <div class="legend-item"><span class="legend-left"><span class="dot dot-profit"></span>Net Profit</span><strong id="leg-profit" class="tabular">-</strong></div>
+            </div>
+          </div>
+
+          <div class="section-label" style="margin-top:18px;">Line-Item Profit Ledger</div>
+          <table class="ledger">
+            <tbody>
+              <tr><td>Gross Order Revenue (Item + Shipping)</td><td id="led-gross">-</td></tr>
+              <tr><td>GST Reserve</td><td id="led-vat">-</td></tr>
+              <tr class="ledger-sub"><td>Gumroad Platform Fee</td><td id="led-tx">-</td></tr>
+              <tr class="ledger-sub"><td>Listing &amp; Per-Order Fixed Fees</td><td id="led-listing">-</td></tr>
+              
+              
+              
+              <tr><td>Payment Processing Fee</td><td id="led-proc">-</td></tr>
+              <tr><td>Product COGS + Actual Shipping</td><td id="led-cogs">-</td></tr>
+              <tr><td>Paid Ad Spend per Order</td><td id="led-ad">-</td></tr>
+              <tr><td>Refund / Return Reserve</td><td id="led-refund">-</td></tr>
+              <tr class="ledger-total"><td>Net Profit per Sale</td><td id="led-net">-</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="cta-card" aria-label="Recommended seller tools">
+  <div class="cta-eyebrow">Scale Your Profit Planning</div>
+  <h3 class="cta-title">Multi-SKU Margin, Cost Inflation &amp; ROAS Studio</h3>
+  <p class="cta-desc">Compare dozens of SKUs side by side, simulate supplier price hikes, and plan safe paid acquisition budgets with zero spreadsheet mess.</p>
+  <div class="cta-actions">
+    <a class="btn btn-primary" href="https://supertymj.gumroad.com/l/sellerprofit-pro" target="_blank" rel="noopener noreferrer">Get SellerProfit Pro</a>
+    <a class="btn" href="https://supertymj.gumroad.com/l/free-roas-calculator" target="_blank" rel="noopener noreferrer">Free ROAS Calculator</a>
+  </div>
+</aside>
+      </div>
+    </section>
+
+    <div class="stack-lg">
+      <section class="card">
+        <h2>2026 Gumroad Fee &amp; Tax Reference – Australia</h2>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr><th>Fee / Tax Item</th><th>2026 Rate (AUD)</th><th>Notes</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Direct Sales Platform Fee</strong></td><td class="tabular">10% + A$0.78</td><td>Base is 10% + $0.50 USD (5% after $20k/mo)</td></tr>
+<tr><td><strong>Direct Payment Processing</strong></td><td class="tabular">2.9% + A$0.45</td><td>Charged on top of Direct 10% + fixed fee</td></tr>
+<tr><td><strong>Discover Marketplace Fee</strong></td><td class="tabular">30% flat</td><td>All card/PayPal processing included (no fixed cents)</td></tr>
+<tr><td><strong>Global Sales Tax / VAT</strong></td><td class="tabular">Merchant of Record</td><td>Gumroad collects &amp; remits buyer VAT/GST automatically</td></tr>
+<tr><td><strong>Monthly Subscription</strong></td><td class="tabular">A$0.00</td><td>Zero monthly fee; pay only per completed sale</td></tr>
+
+            </tbody>
+          </table>
+        </div>
+        <div class="note-box">
+          <strong>Tax &amp; Regional Note (AU):</strong> Australian consumer prices are required to include 10% GST when the seller is registered for GST (generally mandatory at AUD 75,000+ annual GST turnover). Keeping the GST reserve enabled strips 1/11th of the gross order total before calculating profit margins, matching ATO reporting basics. Toggle off if you operate below the registration threshold.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details class="faq-item"><summary>What is the difference between Gumroad Direct and Discover fees in 2026?</summary><p>Direct sales via your own link charge 10% + $0.50 USD equivalent (A$0.78) PLUS card processing (~2.9% + A$0.45). Gumroad Discover marketplace sales charge a flat 30% with all payment processing included.</p></details>
+<details class="faq-item"><summary>Does Gumroad drop below 10% for high-volume creators?</summary><p>Yes. When your paid direct sales surpass $20,000 USD in a single calendar month, Gumroad lowers the percentage fee on subsequent direct sales that month to 5% + $0.50 (plus payment processing). It resets on the 1st of each month.</p></details>
+<details class="faq-item"><summary>Why does the GST toggle default to OFF on Gumroad?</summary><p>Gumroad acts as your global Merchant of Record, automatically calculating, collecting, and remitting VAT, GST, and US sales tax on top of your list price. Toggle it ON only if you intentionally absorb buyer taxes inside a tax-inclusive price.</p></details>
+
+        </div>
+      </section>
+
+      <section class="links-grid">
+        <div class="card">
+          <h3>Other Countries for Gumroad</h3>
+          <div class="chip-list">
+            <a class="link-chip" href="./gumroad-fee-calculator-us.html">Gumroad US (USD)</a>
+<a class="link-chip" href="./gumroad-fee-calculator-uk.html">Gumroad UK (GBP)</a>
+<a class="link-chip" href="./gumroad-fee-calculator-ca.html">Gumroad CA (CAD)</a>
+<a class="link-chip" href="./gumroad-fee-calculator-de.html">Gumroad DE (EUR)</a>
+<a class="link-chip" href="./gumroad-fee-calculator-kr.html">Gumroad KR (KRW)</a>
+
+          </div>
+        </div>
+        <div class="card">
+          <h3>Other Platforms in Australia</h3>
+          <div class="chip-list">
+            <a class="link-chip" href="./etsy-fee-calculator-au.html">Etsy AU</a>
+<a class="link-chip" href="./shopify-fee-calculator-au.html">Shopify AU</a>
+<a class="link-chip" href="./amazon-fba-fee-calculator-au.html">Amazon FBA AU</a>
+<a class="link-chip" href="./tiktok-shop-fee-calculator-au.html">TikTok Shop AU</a>
+<a class="link-chip" href="./ebay-fee-calculator-au.html">eBay AU</a>
+
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><strong>EcomFeeDB</strong> · Global Ecommerce Fee &amp; Profit Modeling Database (Dec 2026)</div>
+      <div class="footer-links">
+        <a href="./index.html">Calculator Hub</a>
+        <a href="./about.html">Methodology &amp; Privacy</a>
+        <a href="./sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+    <p class="footer-disclaimer">
+      <strong>Disclaimer:</strong> EcomFeeDB is an independent, unofficial fee-modeling calculator updated for Dec 2026 schedules. All calculations run entirely locally in your browser with zero cookies, tracking scripts, or server storage. Output figures are informational estimates only and do <strong>not</strong> constitute tax, accounting, financial, or legal advice. Always verify final payouts, VAT/GST thresholds, and category exceptions in your official seller dashboard or with a qualified CPA. Platform names and trademarks belong to their respective owners. AI-assisted portal verified against documented 2026 fee schedules. © 2026 EcomFeeDB.
+    </p>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="./calc.js" defer></script>
+<script type="application/json" id="fee-config">{"pageTitle":"Gumroad Fee Calculator (AU)","platform":"gumroad","country":"au","currency":"AUD","symbol":"A$","decimals":2,"txFeePct":10,"listingFee":0,"orderFixedFee":0.78,"procFeePct":2.9,"procFeeFixed":0.45,"regulatoryFeePct":0,"minReferralFee":0,"fbaFuelSurchargePct":0,"monthlyPlanFee":0,"thirdPartyBakedIn":false,"ebayLowOrderThreshold":0,"ebayLowOrderFixed":0,"ebayIntlPct":1.65}</script>
+</body>
+</html>

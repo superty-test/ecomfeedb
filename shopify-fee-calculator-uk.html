@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopify Fee Calculator UK (2026) — GBP Profit &amp; Break-Even</title>
+  <meta name="description" content="Free 2026 Shopify seller fee calculator for United Kingdom (GBP). Calculate net profit, margin %, UK VAT reserve, break-even price, and BEP ROAS instantly in your browser.">
+  <link rel="canonical" href="https://superty-test.github.io/ecomfeedb/shopify-fee-calculator-uk.html">
+  <meta property="og:title" content="Shopify Fee Calculator UK (2026) — GBP Profit &amp; Break-Even">
+  <meta property="og:description" content="Free 2026 Shopify seller fee calculator for United Kingdom (GBP). Calculate net profit, margin %, UK VAT reserve, break-even price, and BEP ROAS instantly in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://superty-test.github.io/ecomfeedb/shopify-fee-calculator-uk.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="./style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Shopify Fee Calculator (United Kingdom)","url":"https://superty-test.github.io/ecomfeedb/shopify-fee-calculator-uk.html","applicationCategory":"FinanceApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","description":"Free 2026 Shopify seller fee calculator for United Kingdom (GBP). Calculate net profit, margin %, UK VAT reserve, break-even price, and BEP ROAS instantly in your browser.","offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},"dateModified":"2026-12-18"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What are Shopify Basic payment processing fees in United Kingdom for 2026?","acceptedAnswer":{"@type":"Answer","text":"Using native Shopify Payments on the Basic plan in United Kingdom costs 2% + £0.25 per domestic online card order with 0% extra third-party transaction penalty."}},{"@type":"Question","name":"When do I pay the extra 2.0% Shopify transaction fee?","acceptedAnswer":{"@type":"Answer","text":"If you activate an external gateway instead of Shopify Payments on the Basic plan, Shopify adds a 2.0% transaction fee per order. This calculator exposes a one-click toggle so you can immediately compare net margins and monthly plan break-even volume."}},{"@type":"Question","name":"How should I model UK VAT on my Shopify store?","acceptedAnswer":{"@type":"Answer","text":"UK retail listings display prices inclusive of 20% Value-Added Tax (VAT) for VAT-registered businesses (current registration threshold: GBP 90,000 trailing 12-month taxable turnover). This calculator extracts VAT from gross order revenue so you avoid counting tax owed to HMRC as net profit. Toggle off if you are not yet VAT-registered."}}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./index.html">
+      <span class="brand-mark">EF</span>
+      <span>EcomFeeDB</span>
+      <span class="brand-badge">2026</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="./index.html">All 36 Calculators</a>
+      <a class="hide-sm" href="./index.html#compare">Fee Matrix</a>
+      <a href="./about.html">Methodology &amp; Disclaimer</a>
+      <button type="button" id="theme-toggle" class="theme-btn" aria-label="Toggle color theme">Dark Mode</button>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="./index.html">EcomFeeDB</a>
+      <span>/</span>
+      <a href="./index.html#group-shopify">Shopify</a>
+      <span>/</span>
+      <span aria-current="page">United Kingdom (GBP)</span>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-meta">
+        <span class="pill pill-shopify">Shopify</span>
+        <span class="pill">UK · GBP (£)</span>
+        <span class="pill pill-accent">Updated Dec 2026</span>
+        <span class="pill pill-profit">Client-Side Only</span>
+      </div>
+      <h1>Shopify Fee Calculator – United Kingdom (GBP)</h1>
+      <p class="lead">Estimate your true take-home profit selling on Shopify in United Kingdom (GBP). This calculator embeds 2026 fee rates — UK Shopify Basic is &#163;25/month (&#163;19/mo annual). Domestic UK Visa/Mastercard processing via Shopify Payments is 2.0% + &#163;0.25 (higher for Amex/international cards). Third-party gateways add 2.0%.</p>
+    </section>
+
+    <section class="calc-grid" aria-label="Interactive fee calculator">
+      <form id="calc-form" class="card" novalidate>
+        <div class="section-label">Order Revenue (GBP)</div>
+        <div class="field-grid">
+          <div class="field">
+            <label for="in-sale-price">Item Sale Price</label>
+            <div class="input-wrap">
+              <span class="input-prefix">£</span>
+              <input type="number" id="in-sale-price" class="has-prefix" value="32" min="0" step="0.01">
+            </div>
+          </div>
+          <div class="field">
+            <label for="in-shipping-charged">Shipping Charged to Buyer</label>
+            <div class="input-wrap">
+              <span class="input-prefix">£</span>
+              <input type="number" id="in-shipping-charged" class="has-prefix" value="4" min="0" step="0.01">
+            </div>
+          </div>
+        </div>
+
+        <div class="section-label">Unit Costs &amp; Acquisition</div>
+        <div class="field-grid">
+          <div class="field">
+            <label for="in-cogs">Product COGS / Materials</label>
+            <div class="input-wrap">
+              <span class="input-prefix">£</span>
+              <input type="number" id="in-cogs" class="has-prefix" value="9.5" min="0" step="0.01">
+            </div>
+          </div>
+          <div class="field">
+            <label for="in-shipping-cost">Actual Shipping &amp; Packaging</label>
+            <div class="input-wrap">
+              <span class="input-prefix">£</span>
+              <input type="number" id="in-shipping-cost" class="has-prefix" value="4.2" min="0" step="0.01">
+            </div>
+          </div>
+          <div class="field">
+            <label for="in-ad-spend">Ad Spend per Order (CPA)</label>
+            <div class="input-wrap">
+              <span class="input-prefix">£</span>
+              <input type="number" id="in-ad-spend" class="has-prefix" value="2.8" min="0" step="0.01">
+            </div>
+          </div>
+          <div class="field">
+            <label for="in-refund-rate">Refund / Return Reserve</label>
+            <div class="input-wrap">
+              <input type="number" id="in-refund-rate" class="has-suffix" value="2" min="0" max="50" step="0.5">
+              <span class="input-suffix">%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-label">Tax Reserve (UK VAT)</div>
+        <div class="toggle-row">
+          <div class="toggle-info">
+            <span class="toggle-title">Include UK VAT Reserve</span>
+            <span class="toggle-desc">Extracts tax-inclusive UK VAT from gross order revenue</span>
+          </div>
+          <label class="switch" aria-label="Toggle tax reserve">
+            <input type="checkbox" id="in-vat-toggle" checked>
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div id="vat-rate-wrap" class="field" style="margin-top:10px;">
+          <label for="in-vat-rate">UK VAT Rate (%)</label>
+          <div class="input-wrap">
+            <input type="number" id="in-vat-rate" class="has-suffix" value="20" min="0" max="35" step="0.25">
+            <span class="input-suffix">%</span>
+          </div>
+          <span class="field-hint">Standard 20% VAT (tax-inclusive retail pricing)</span>
+        </div>
+
+        <div class="section-label">Shopify Basic Plan Options</div>
+<div class="toggle-row">
+  <div class="toggle-info">
+    <span class="toggle-title">Use 3rd-Party Gateway (+2.0%)</span>
+    <span class="toggle-desc">Off = native Shopify Payments (2% + £0.25)</span>
+  </div>
+  <label class="switch" aria-label="Toggle third-party gateway fee">
+    <input type="checkbox" id="in-shopify-3p">
+    <span class="slider"></span>
+  </label>
+</div>
+<div class="note-box">
+  <strong>Monthly Plan Break-Even:</strong> <span id="shopify-plan-be">Calculating...</span>
+</div>
+
+        <div class="action-row">
+          <button type="button" id="btn-copy" class="btn btn-primary">Copy Summary</button>
+          <button type="button" id="btn-reset" class="btn">Reset Defaults</button>
+        </div>
+      </form>
+
+      <div class="results-sticky">
+        <div class="card">
+          <div id="kpi-hero" class="kpi-hero">
+            <div>
+              <div class="kpi-hero-label">Net Profit per Sale</div>
+              <div id="kpi-net-profit" class="kpi-hero-value tabular">-</div>
+            </div>
+            <div class="margin-badge">
+              <div id="kpi-net-margin" class="margin-badge-val tabular">-</div>
+              <div class="margin-badge-lbl">Net Margin</div>
+            </div>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">Total Marketplace Fees</div>
+              <div id="kpi-mkt-fees" class="kpi-tile-val tabular">-</div>
+            </div>
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">Payment Processing</div>
+              <div id="kpi-proc-fees" class="kpi-tile-val tabular">-</div>
+            </div>
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">UK VAT Reserve</div>
+              <div id="kpi-vat-reserve" class="kpi-tile-val tabular">-</div>
+            </div>
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">Break-Even Item Price</div>
+              <div id="kpi-bep-price" class="kpi-tile-val tabular">-</div>
+            </div>
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">Break-Even ROAS (BEP)</div>
+              <div id="kpi-bep-roas" class="kpi-tile-val tabular">-</div>
+            </div>
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">Max Allowable CPA</div>
+              <div id="kpi-max-cpa" class="kpi-tile-val tabular">-</div>
+            </div>
+          </div>
+
+          <div class="chart-wrap" aria-label="Revenue breakdown bar chart">
+            <svg id="breakdown-svg" class="chart-svg" viewBox="0 0 1000 28" preserveAspectRatio="none" role="img" aria-label="Visual breakdown of costs, fees, taxes, ads, and net profit"></svg>
+            <div class="chart-legend">
+              <div class="legend-item"><span class="legend-left"><span class="dot dot-cost"></span>COGS &amp; Shipping</span><strong id="leg-cost" class="tabular">-</strong></div>
+              <div class="legend-item"><span class="legend-left"><span class="dot dot-fee"></span>Fees &amp; Processing</span><strong id="leg-fee" class="tabular">-</strong></div>
+              <div class="legend-item"><span class="legend-left"><span class="dot dot-tax"></span>UK VAT Reserve</span><strong id="leg-tax" class="tabular">-</strong></div>
+              <div class="legend-item"><span class="legend-left"><span class="dot dot-ad"></span>Ads &amp; Refunds</span><strong id="leg-ad" class="tabular">-</strong></div>
+              <div class="legend-item"><span class="legend-left"><span class="dot dot-profit"></span>Net Profit</span><strong id="leg-profit" class="tabular">-</strong></div>
+            </div>
+          </div>
+
+          <div class="section-label" style="margin-top:18px;">Line-Item Profit Ledger</div>
+          <table class="ledger">
+            <tbody>
+              <tr><td>Gross Order Revenue (Item + Shipping)</td><td id="led-gross">-</td></tr>
+              <tr><td>UK VAT Reserve</td><td id="led-vat">-</td></tr>
+              <tr class="ledger-sub"><td>Shopify Platform Fee</td><td id="led-tx">-</td></tr>
+              <tr class="ledger-sub"><td>Listing &amp; Per-Order Fixed Fees</td><td id="led-listing">-</td></tr>
+              
+              
+              <tr class="ledger-sub"><td id="led-addon-lbl">Optional Add-on Fees</td><td id="led-addon">-</td></tr>
+              <tr><td>Payment Processing Fee</td><td id="led-proc">-</td></tr>
+              <tr><td>Product COGS + Actual Shipping</td><td id="led-cogs">-</td></tr>
+              <tr><td>Paid Ad Spend per Order</td><td id="led-ad">-</td></tr>
+              <tr><td>Refund / Return Reserve</td><td id="led-refund">-</td></tr>
+              <tr class="ledger-total"><td>Net Profit per Sale</td><td id="led-net">-</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="cta-card" aria-label="Recommended seller tools">
+  <div class="cta-eyebrow">Scale Your Profit Planning</div>
+  <h3 class="cta-title">Multi-SKU Margin, Cost Inflation &amp; ROAS Studio</h3>
+  <p class="cta-desc">Compare dozens of SKUs side by side, simulate supplier price hikes, and plan safe paid acquisition budgets with zero spreadsheet mess.</p>
+  <div class="cta-actions">
+    <a class="btn btn-primary" href="https://supertymj.gumroad.com/l/sellerprofit-pro" target="_blank" rel="noopener noreferrer">Get SellerProfit Pro</a>
+    <a class="btn" href="https://supertymj.gumroad.com/l/free-roas-calculator" target="_blank" rel="noopener noreferrer">Free ROAS Calculator</a>
+  </div>
+</aside>
+      </div>
+    </section>
+
+    <div class="stack-lg">
+      <section class="card">
+        <h2>2026 Shopify Fee &amp; Tax Reference – United Kingdom</h2>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr><th>Fee / Tax Item</th><th>2026 Rate (GBP)</th><th>Notes</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Basic Plan Subscription</strong></td><td class="tabular">&#163;25.00 / month</td><td>Shown in break-even order count below KPIs</td></tr>
+<tr><td><strong>Shopify Payments (Online)</strong></td><td class="tabular">2% + &#163;0.25</td><td>Domestic Visa/Mastercard Basic tier</td></tr>
+<tr><td><strong>3rd-Party Gateway Fee</strong></td><td class="tabular">2.0% if NOT using Shopify Payments</td><td>Drops to 1% on Grow / 0.5%-0.6% on Advanced</td></tr>
+<tr><td><strong>Amex / Cross-Border Cards</strong></td><td class="tabular">+1.0% to +1.5% typical</td><td>Optional buffer via extra ad/cost adjustment</td></tr>
+<tr><td><strong>UK VAT</strong></td><td class="tabular">20% default</td><td>Standard 20% VAT (tax-inclusive retail pricing)</td></tr>
+
+            </tbody>
+          </table>
+        </div>
+        <div class="note-box">
+          <strong>Tax &amp; Regional Note (UK):</strong> UK retail listings display prices inclusive of 20% Value-Added Tax (VAT) for VAT-registered businesses (current registration threshold: GBP 90,000 trailing 12-month taxable turnover). This calculator extracts VAT from gross order revenue so you avoid counting tax owed to HMRC as net profit. Toggle off if you are not yet VAT-registered.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details class="faq-item"><summary>What are Shopify Basic payment processing fees in United Kingdom for 2026?</summary><p>Using native Shopify Payments on the Basic plan in United Kingdom costs 2% + &#163;0.25 per domestic online card order with 0% extra third-party transaction penalty.</p></details>
+<details class="faq-item"><summary>When do I pay the extra 2.0% Shopify transaction fee?</summary><p>If you activate an external gateway instead of Shopify Payments on the Basic plan, Shopify adds a 2.0% transaction fee per order. This calculator exposes a one-click toggle so you can immediately compare net margins and monthly plan break-even volume.</p></details>
+<details class="faq-item"><summary>How should I model UK VAT on my Shopify store?</summary><p>UK retail listings display prices inclusive of 20% Value-Added Tax (VAT) for VAT-registered businesses (current registration threshold: GBP 90,000 trailing 12-month taxable turnover). This calculator extracts VAT from gross order revenue so you avoid counting tax owed to HMRC as net profit. Toggle off if you are not yet VAT-registered.</p></details>
+
+        </div>
+      </section>
+
+      <section class="links-grid">
+        <div class="card">
+          <h3>Other Countries for Shopify</h3>
+          <div class="chip-list">
+            <a class="link-chip" href="./shopify-fee-calculator-us.html">Shopify US (USD)</a>
+<a class="link-chip" href="./shopify-fee-calculator-ca.html">Shopify CA (CAD)</a>
+<a class="link-chip" href="./shopify-fee-calculator-au.html">Shopify AU (AUD)</a>
+<a class="link-chip" href="./shopify-fee-calculator-de.html">Shopify DE (EUR)</a>
+<a class="link-chip" href="./shopify-fee-calculator-kr.html">Shopify KR (KRW)</a>
+
+          </div>
+        </div>
+        <div class="card">
+          <h3>Other Platforms in United Kingdom</h3>
+          <div class="chip-list">
+            <a class="link-chip" href="./etsy-fee-calculator-uk.html">Etsy UK</a>
+<a class="link-chip" href="./amazon-fba-fee-calculator-uk.html">Amazon FBA UK</a>
+<a class="link-chip" href="./tiktok-shop-fee-calculator-uk.html">TikTok Shop UK</a>
+<a class="link-chip" href="./ebay-fee-calculator-uk.html">eBay UK</a>
+<a class="link-chip" href="./gumroad-fee-calculator-uk.html">Gumroad UK</a>
+
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><strong>EcomFeeDB</strong> · Global Ecommerce Fee &amp; Profit Modeling Database (Dec 2026)</div>
+      <div class="footer-links">
+        <a href="./index.html">Calculator Hub</a>
+        <a href="./about.html">Methodology &amp; Privacy</a>
+        <a href="./sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+    <p class="footer-disclaimer">
+      <strong>Disclaimer:</strong> EcomFeeDB is an independent, unofficial fee-modeling calculator updated for Dec 2026 schedules. All calculations run entirely locally in your browser with zero cookies, tracking scripts, or server storage. Output figures are informational estimates only and do <strong>not</strong> constitute tax, accounting, financial, or legal advice. Always verify final payouts, VAT/GST thresholds, and category exceptions in your official seller dashboard or with a qualified CPA. Platform names and trademarks belong to their respective owners. AI-assisted portal verified against documented 2026 fee schedules. © 2026 EcomFeeDB.
+    </p>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="./calc.js" defer></script>
+<script type="application/json" id="fee-config">{"pageTitle":"Shopify Fee Calculator (UK)","platform":"shopify","country":"uk","currency":"GBP","symbol":"£","decimals":2,"txFeePct":0,"listingFee":0,"orderFixedFee":0,"procFeePct":2,"procFeeFixed":0.25,"regulatoryFeePct":0,"minReferralFee":0,"fbaFuelSurchargePct":0,"monthlyPlanFee":25,"thirdPartyBakedIn":false,"ebayLowOrderThreshold":0,"ebayLowOrderFixed":0,"ebayIntlPct":1.65}</script>
+</body>
+</html>

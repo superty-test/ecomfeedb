@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Etsy Fee Calculator US (2026) — USD Profit &amp; Break-Even</title>
+  <meta name="description" content="Free 2026 Etsy seller fee calculator for United States (USD). Calculate net profit, margin %, Sales Tax reserve, break-even price, and BEP ROAS instantly in your browser.">
+  <link rel="canonical" href="https://superty-test.github.io/ecomfeedb/etsy-fee-calculator-us.html">
+  <meta property="og:title" content="Etsy Fee Calculator US (2026) — USD Profit &amp; Break-Even">
+  <meta property="og:description" content="Free 2026 Etsy seller fee calculator for United States (USD). Calculate net profit, margin %, Sales Tax reserve, break-even price, and BEP ROAS instantly in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://superty-test.github.io/ecomfeedb/etsy-fee-calculator-us.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="./style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Etsy Fee Calculator (United States)","url":"https://superty-test.github.io/ecomfeedb/etsy-fee-calculator-us.html","applicationCategory":"FinanceApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","description":"Free 2026 Etsy seller fee calculator for United States (USD). Calculate net profit, margin %, Sales Tax reserve, break-even price, and BEP ROAS instantly in your browser.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"dateModified":"2026-12-18"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How are Etsy fees calculated in United States in 2026?","acceptedAnswer":{"@type":"Answer","text":"Every sale in United States combines the $0.20 USD equivalent listing fee ($0.20), a 6.5% transaction fee on item price plus shipping, and US Etsy Payments processing of 3% + $0.25."}},{"@type":"Question","name":"Should I turn on the 15% Offsite Ads toggle?","acceptedAnswer":{"@type":"Answer","text":"Etsy charges 15% on orders attributed to Offsite Ads (reduced to 12% and mandatory once your shop exceeds $10,000 USD in trailing 12-month sales). Toggle it on to verify that your unit margin stays profitable even on ad-attributed orders."}},{"@type":"Question","name":"How does Sales Tax affect my Etsy profit in USD?","acceptedAnswer":{"@type":"Answer","text":"In the United States, most major marketplaces collect and remit buyer state sales tax automatically under marketplace facilitator laws. Leave the tax reserve toggle off for typical US marketplace orders, or enable it with your state\u0027s combined rate (for example, 6%-9.5%) to stress-test direct-to-consumer or tax-inclusive pricing."}}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./index.html">
+      <span class="brand-mark">EF</span>
+      <span>EcomFeeDB</span>
+      <span class="brand-badge">2026</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="./index.html">All 36 Calculators</a>
+      <a class="hide-sm" href="./index.html#compare">Fee Matrix</a>
+      <a href="./about.html">Methodology &amp; Disclaimer</a>
+      <button type="button" id="theme-toggle" class="theme-btn" aria-label="Toggle color theme">Dark Mode</button>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="./index.html">EcomFeeDB</a>
+      <span>/</span>
+      <a href="./index.html#group-etsy">Etsy</a>
+      <span>/</span>
+      <span aria-current="page">United States (USD)</span>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-meta">
+        <span class="pill pill-etsy">Etsy</span>
+        <span class="pill">US · USD ($)</span>
+        <span class="pill pill-accent">Updated Dec 2026</span>
+        <span class="pill pill-profit">Client-Side Only</span>
+      </div>
+      <h1>Etsy Fee Calculator – United States (USD)</h1>
+      <p class="lead">Estimate your true take-home profit selling on Etsy in United States (USD). This calculator embeds 2026 fee rates — US Etsy Payments charges 3.0% + $0.25 per order. Transaction fees (6.5%) apply to item price, shipping charged, and gift wrap, but NOT US state sales tax collected by Etsy.</p>
+    </section>
+
+    <section class="calc-grid" aria-label="Interactive fee calculator">
+      <form id="calc-form" class="card" novalidate>
+        <div class="section-label">Order Revenue (USD)</div>
+        <div class="field-grid">
+          <div class="field">
+            <label for="in-sale-price">Item Sale Price</label>
+            <div class="input-wrap">
+              <span class="input-prefix">$</span>
+              <input type="number" id="in-sale-price" class="has-prefix" value="40" min="0" step="0.01">
+            </div>
+          </div>
+          <div class="field">
+            <label for="in-shipping-charged">Shipping Charged to Buyer</label>
+            <div class="input-wrap">
+              <span class="input-prefix">$</span>
+              <input type="number" id="in-shipping-charged" class="has-prefix" value="5" min="0" step="0.01">
+            </div>
+          </div>
+        </div>
+
+        <div class="section-label">Unit Costs &amp; Acquisition</div>
+        <div class="field-grid">
+          <div class="field">
+            <label for="in-cogs">Product COGS / Materials</label>
+            <div class="input-wrap">
+              <span class="input-prefix">$</span>
+              <input type="number" id="in-cogs" class="has-prefix" value="12" min="0" step="0.01">
+            </div>
+          </div>
+          <div class="field">
+            <label for="in-shipping-cost">Actual Shipping &amp; Packaging</label>
+            <div class="input-wrap">
+              <span class="input-prefix">$</span>
+              <input type="number" id="in-shipping-cost" class="has-prefix" value="5.5" min="0" step="0.01">
+            </div>
+          </div>
+          <div class="field">
+            <label for="in-ad-spend">Ad Spend per Order (CPA)</label>
+            <div class="input-wrap">
+              <span class="input-prefix">$</span>
+              <input type="number" id="in-ad-spend" class="has-prefix" value="3.5" min="0" step="0.01">
+            </div>
+          </div>
+          <div class="field">
+            <label for="in-refund-rate">Refund / Return Reserve</label>
+            <div class="input-wrap">
+              <input type="number" id="in-refund-rate" class="has-suffix" value="2" min="0" max="50" step="0.5">
+              <span class="input-suffix">%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-label">Tax Reserve (Sales Tax)</div>
+        <div class="toggle-row">
+          <div class="toggle-info">
+            <span class="toggle-title">Include Sales Tax Reserve</span>
+            <span class="toggle-desc">Extracts tax-inclusive Sales Tax from gross order revenue</span>
+          </div>
+          <label class="switch" aria-label="Toggle tax reserve">
+            <input type="checkbox" id="in-vat-toggle">
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div id="vat-rate-wrap" class="field" style="margin-top:10px;">
+          <label for="in-vat-rate">Sales Tax Rate (%)</label>
+          <div class="input-wrap">
+            <input type="number" id="in-vat-rate" class="has-suffix" value="0" min="0" max="35" step="0.25">
+            <span class="input-suffix">%</span>
+          </div>
+          <span class="field-hint">State sales tax (0-10.25% marketplace facilitator)</span>
+        </div>
+
+        <div class="section-label">Etsy 2026 Options</div>
+<div class="toggle-row">
+  <div class="toggle-info">
+    <span class="toggle-title">Etsy Offsite Ads Fee</span>
+    <span class="toggle-desc">Applies to orders attributed to external Google/social ads</span>
+  </div>
+  <label class="switch" aria-label="Toggle Etsy Offsite Ads">
+    <input type="checkbox" id="in-etsy-offsite">
+    <span class="slider"></span>
+  </label>
+</div>
+<div id="etsy-offsite-rate-wrap" class="field" style="display:none;margin-top:10px;">
+  <label for="in-etsy-offsite-rate">Offsite Ads Rate Tier</label>
+  <select id="in-etsy-offsite-rate">
+    <option value="15" selected>15% Standard (under $10k/yr sales)</option>
+    <option value="12">12% High-Volume (mandatory over $10k/yr)</option>
+  </select>
+</div>
+<div class="toggle-row">
+  <div class="toggle-info">
+    <span class="toggle-title">Currency Conversion Fee (+2.5%)</span>
+    <span class="toggle-desc">Only if listing currency differs from payout bank currency</span>
+  </div>
+  <label class="switch" aria-label="Toggle currency conversion fee">
+    <input type="checkbox" id="in-etsy-fx">
+    <span class="slider"></span>
+  </label>
+</div>
+
+        <div class="action-row">
+          <button type="button" id="btn-copy" class="btn btn-primary">Copy Summary</button>
+          <button type="button" id="btn-reset" class="btn">Reset Defaults</button>
+        </div>
+      </form>
+
+      <div class="results-sticky">
+        <div class="card">
+          <div id="kpi-hero" class="kpi-hero">
+            <div>
+              <div class="kpi-hero-label">Net Profit per Sale</div>
+              <div id="kpi-net-profit" class="kpi-hero-value tabular">-</div>
+            </div>
+            <div class="margin-badge">
+              <div id="kpi-net-margin" class="margin-badge-val tabular">-</div>
+              <div class="margin-badge-lbl">Net Margin</div>
+            </div>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">Total Marketplace Fees</div>
+              <div id="kpi-mkt-fees" class="kpi-tile-val tabular">-</div>
+            </div>
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">Payment Processing</div>
+              <div id="kpi-proc-fees" class="kpi-tile-val tabular">-</div>
+            </div>
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">Sales Tax Reserve</div>
+              <div id="kpi-vat-reserve" class="kpi-tile-val tabular">-</div>
+            </div>
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">Break-Even Item Price</div>
+              <div id="kpi-bep-price" class="kpi-tile-val tabular">-</div>
+            </div>
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">Break-Even ROAS (BEP)</div>
+              <div id="kpi-bep-roas" class="kpi-tile-val tabular">-</div>
+            </div>
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">Max Allowable CPA</div>
+              <div id="kpi-max-cpa" class="kpi-tile-val tabular">-</div>
+            </div>
+          </div>
+
+          <div class="chart-wrap" aria-label="Revenue breakdown bar chart">
+            <svg id="breakdown-svg" class="chart-svg" viewBox="0 0 1000 28" preserveAspectRatio="none" role="img" aria-label="Visual breakdown of costs, fees, taxes, ads, and net profit"></svg>
+            <div class="chart-legend">
+              <div class="legend-item"><span class="legend-left"><span class="dot dot-cost"></span>COGS &amp; Shipping</span><strong id="leg-cost" class="tabular">-</strong></div>
+              <div class="legend-item"><span class="legend-left"><span class="dot dot-fee"></span>Fees &amp; Processing</span><strong id="leg-fee" class="tabular">-</strong></div>
+              <div class="legend-item"><span class="legend-left"><span class="dot dot-tax"></span>Sales Tax Reserve</span><strong id="leg-tax" class="tabular">-</strong></div>
+              <div class="legend-item"><span class="legend-left"><span class="dot dot-ad"></span>Ads &amp; Refunds</span><strong id="leg-ad" class="tabular">-</strong></div>
+              <div class="legend-item"><span class="legend-left"><span class="dot dot-profit"></span>Net Profit</span><strong id="leg-profit" class="tabular">-</strong></div>
+            </div>
+          </div>
+
+          <div class="section-label" style="margin-top:18px;">Line-Item Profit Ledger</div>
+          <table class="ledger">
+            <tbody>
+              <tr><td>Gross Order Revenue (Item + Shipping)</td><td id="led-gross">-</td></tr>
+              <tr><td>Sales Tax Reserve</td><td id="led-vat">-</td></tr>
+              <tr class="ledger-sub"><td>Etsy Transaction Fee</td><td id="led-tx">-</td></tr>
+              <tr class="ledger-sub"><td>Listing &amp; Per-Order Fixed Fees</td><td id="led-listing">-</td></tr>
+              
+              
+              <tr class="ledger-sub"><td id="led-addon-lbl">Optional Add-on Fees</td><td id="led-addon">-</td></tr>
+              <tr><td>Payment Processing Fee</td><td id="led-proc">-</td></tr>
+              <tr><td>Product COGS + Actual Shipping</td><td id="led-cogs">-</td></tr>
+              <tr><td>Paid Ad Spend per Order</td><td id="led-ad">-</td></tr>
+              <tr><td>Refund / Return Reserve</td><td id="led-refund">-</td></tr>
+              <tr class="ledger-total"><td>Net Profit per Sale</td><td id="led-net">-</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="cta-card" aria-label="Recommended seller tools">
+  <div class="cta-eyebrow">Go Beyond Single-Order Math</div>
+  <h3 class="cta-title">Price Every Handmade Batch &amp; Material Cost Accurately</h3>
+  <p class="cta-desc">Track raw materials, packaging, batch yield, hourly labor, and Etsy fee tiers across your entire product catalog in one clean toolkit.</p>
+  <div class="cta-actions">
+    <a class="btn btn-primary" href="https://supertymj.gumroad.com/l/batchcraft-pro" target="_blank" rel="noopener noreferrer">Try BatchCraft Pro</a>
+    <a class="btn" href="https://supertymj.gumroad.com/l/sellerprofit-pro" target="_blank" rel="noopener noreferrer">SellerProfit Pro</a>
+  </div>
+</aside>
+      </div>
+    </section>
+
+    <div class="stack-lg">
+      <section class="card">
+        <h2>2026 Etsy Fee &amp; Tax Reference – United States</h2>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr><th>Fee / Tax Item</th><th>2026 Rate (USD)</th><th>Notes</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Listing Fee</strong></td><td class="tabular">$0.20 per item / 4-month renewal</td><td>Global baseline is $0.20 USD</td></tr>
+<tr><td><strong>Transaction Fee</strong></td><td class="tabular">6.5% of order total</td><td>Applies to item price + shipping + gift wrap</td></tr>
+<tr><td><strong>Etsy Payments Processing</strong></td><td class="tabular">3% + $0.25</td><td>Country-specific domestic rate (2026)</td></tr>
+<tr><td><strong>Regulatory Operating Fee</strong></td><td class="tabular">0%</td><td>None in this market</td></tr>
+<tr><td><strong>Offsite Ads (Optional/Mandatory)</strong></td><td class="tabular">15% (12% over $10k/yr)</td><td>Mandatory above $10k USD trailing 12-mo sales</td></tr>
+<tr><td><strong>Currency Conversion (Optional)</strong></td><td class="tabular">2.5%</td><td>Only if listing currency differs from payout currency</td></tr>
+<tr><td><strong>Sales Tax</strong></td><td class="tabular">0% default</td><td>State sales tax (0-10.25% marketplace facilitator)</td></tr>
+
+            </tbody>
+          </table>
+        </div>
+        <div class="note-box">
+          <strong>Tax &amp; Regional Note (US):</strong> In the United States, most major marketplaces collect and remit buyer state sales tax automatically under marketplace facilitator laws. Leave the tax reserve toggle off for typical US marketplace orders, or enable it with your state&#39;s combined rate (for example, 6%-9.5%) to stress-test direct-to-consumer or tax-inclusive pricing.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details class="faq-item"><summary>How are Etsy fees calculated in United States in 2026?</summary><p>Every sale in United States combines the $0.20 USD equivalent listing fee ($0.20), a 6.5% transaction fee on item price plus shipping, and US Etsy Payments processing of 3% + $0.25.</p></details>
+<details class="faq-item"><summary>Should I turn on the 15% Offsite Ads toggle?</summary><p>Etsy charges 15% on orders attributed to Offsite Ads (reduced to 12% and mandatory once your shop exceeds $10,000 USD in trailing 12-month sales). Toggle it on to verify that your unit margin stays profitable even on ad-attributed orders.</p></details>
+<details class="faq-item"><summary>How does Sales Tax affect my Etsy profit in USD?</summary><p>In the United States, most major marketplaces collect and remit buyer state sales tax automatically under marketplace facilitator laws. Leave the tax reserve toggle off for typical US marketplace orders, or enable it with your state&#39;s combined rate (for example, 6%-9.5%) to stress-test direct-to-consumer or tax-inclusive pricing.</p></details>
+
+        </div>
+      </section>
+
+      <section class="links-grid">
+        <div class="card">
+          <h3>Other Countries for Etsy</h3>
+          <div class="chip-list">
+            <a class="link-chip" href="./etsy-fee-calculator-uk.html">Etsy UK (GBP)</a>
+<a class="link-chip" href="./etsy-fee-calculator-ca.html">Etsy CA (CAD)</a>
+<a class="link-chip" href="./etsy-fee-calculator-au.html">Etsy AU (AUD)</a>
+<a class="link-chip" href="./etsy-fee-calculator-de.html">Etsy DE (EUR)</a>
+<a class="link-chip" href="./etsy-fee-calculator-kr.html">Etsy KR (KRW)</a>
+
+          </div>
+        </div>
+        <div class="card">
+          <h3>Other Platforms in United States</h3>
+          <div class="chip-list">
+            <a class="link-chip" href="./shopify-fee-calculator-us.html">Shopify US</a>
+<a class="link-chip" href="./amazon-fba-fee-calculator-us.html">Amazon FBA US</a>
+<a class="link-chip" href="./tiktok-shop-fee-calculator-us.html">TikTok Shop US</a>
+<a class="link-chip" href="./ebay-fee-calculator-us.html">eBay US</a>
+<a class="link-chip" href="./gumroad-fee-calculator-us.html">Gumroad US</a>
+
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><strong>EcomFeeDB</strong> · Global Ecommerce Fee &amp; Profit Modeling Database (Dec 2026)</div>
+      <div class="footer-links">
+        <a href="./index.html">Calculator Hub</a>
+        <a href="./about.html">Methodology &amp; Privacy</a>
+        <a href="./sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+    <p class="footer-disclaimer">
+      <strong>Disclaimer:</strong> EcomFeeDB is an independent, unofficial fee-modeling calculator updated for Dec 2026 schedules. All calculations run entirely locally in your browser with zero cookies, tracking scripts, or server storage. Output figures are informational estimates only and do <strong>not</strong> constitute tax, accounting, financial, or legal advice. Always verify final payouts, VAT/GST thresholds, and category exceptions in your official seller dashboard or with a qualified CPA. Platform names and trademarks belong to their respective owners. AI-assisted portal verified against documented 2026 fee schedules. © 2026 EcomFeeDB.
+    </p>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="./calc.js" defer></script>
+<script type="application/json" id="fee-config">{"pageTitle":"Etsy Fee Calculator (US)","platform":"etsy","country":"us","currency":"USD","symbol":"$","decimals":2,"txFeePct":6.5,"listingFee":0.2,"orderFixedFee":0,"procFeePct":3,"procFeeFixed":0.25,"regulatoryFeePct":0,"minReferralFee":0,"fbaFuelSurchargePct":0,"monthlyPlanFee":0,"thirdPartyBakedIn":false,"ebayLowOrderThreshold":0,"ebayLowOrderFixed":0,"ebayIntlPct":1.65}</script>
+</body>
+</html>

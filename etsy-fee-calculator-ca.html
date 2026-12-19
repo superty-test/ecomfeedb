@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Etsy Fee Calculator CA (2026) — CAD Profit &amp; Break-Even</title>
+  <meta name="description" content="Free 2026 Etsy seller fee calculator for Canada (CAD). Calculate net profit, margin %, GST/HST reserve, break-even price, and BEP ROAS instantly in your browser.">
+  <link rel="canonical" href="https://superty-test.github.io/ecomfeedb/etsy-fee-calculator-ca.html">
+  <meta property="og:title" content="Etsy Fee Calculator CA (2026) — CAD Profit &amp; Break-Even">
+  <meta property="og:description" content="Free 2026 Etsy seller fee calculator for Canada (CAD). Calculate net profit, margin %, GST/HST reserve, break-even price, and BEP ROAS instantly in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://superty-test.github.io/ecomfeedb/etsy-fee-calculator-ca.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="./style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Etsy Fee Calculator (Canada)","url":"https://superty-test.github.io/ecomfeedb/etsy-fee-calculator-ca.html","applicationCategory":"FinanceApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","description":"Free 2026 Etsy seller fee calculator for Canada (CAD). Calculate net profit, margin %, GST/HST reserve, break-even price, and BEP ROAS instantly in your browser.","offers":{"@type":"Offer","price":"0","priceCurrency":"CAD"},"dateModified":"2026-12-18"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How are Etsy fees calculated in Canada in 2026?","acceptedAnswer":{"@type":"Answer","text":"Every sale in Canada combines the $0.20 USD equivalent listing fee (C$0.28), a 6.5% transaction fee on item price plus shipping, and CA Etsy Payments processing of 3% + C$0.25."}},{"@type":"Question","name":"Should I turn on the 15% Offsite Ads toggle?","acceptedAnswer":{"@type":"Answer","text":"Etsy charges 15% on orders attributed to Offsite Ads (reduced to 12% and mandatory once your shop exceeds $10,000 USD in trailing 12-month sales). Toggle it on to verify that your unit margin stays profitable even on ad-attributed orders."}},{"@type":"Question","name":"How does GST/HST affect my Etsy profit in CAD?","acceptedAnswer":{"@type":"Answer","text":"Canada applies a 5% federal GST nationwide, replaced by combined HST in participating provinces (for example, 13% in Ontario and 15% in Atlantic provinces) or paired with PST/QST elsewhere. Edit the rate field to match your primary buyer province (5% GST to 15% HST), and toggle on if your retail price already includes tax."}}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./index.html">
+      <span class="brand-mark">EF</span>
+      <span>EcomFeeDB</span>
+      <span class="brand-badge">2026</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="./index.html">All 36 Calculators</a>
+      <a class="hide-sm" href="./index.html#compare">Fee Matrix</a>
+      <a href="./about.html">Methodology &amp; Disclaimer</a>
+      <button type="button" id="theme-toggle" class="theme-btn" aria-label="Toggle color theme">Dark Mode</button>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="./index.html">EcomFeeDB</a>
+      <span>/</span>
+      <a href="./index.html#group-etsy">Etsy</a>
+      <span>/</span>
+      <span aria-current="page">Canada (CAD)</span>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-meta">
+        <span class="pill pill-etsy">Etsy</span>
+        <span class="pill">CA · CAD (C$)</span>
+        <span class="pill pill-accent">Updated Dec 2026</span>
+        <span class="pill pill-profit">Client-Side Only</span>
+      </div>
+      <h1>Etsy Fee Calculator – Canada (CAD)</h1>
+      <p class="lead">Estimate your true take-home profit selling on Etsy in Canada (CAD). This calculator embeds 2026 fee rates — Canada Etsy Payments is 3.0% + C$0.25 on domestic/US orders (4.0% + C$0.25 on other international orders). Listing fee is $0.20 USD (~C$0.28 equivalent).</p>
+    </section>
+
+    <section class="calc-grid" aria-label="Interactive fee calculator">
+      <form id="calc-form" class="card" novalidate>
+        <div class="section-label">Order Revenue (CAD)</div>
+        <div class="field-grid">
+          <div class="field">
+            <label for="in-sale-price">Item Sale Price</label>
+            <div class="input-wrap">
+              <span class="input-prefix">C$</span>
+              <input type="number" id="in-sale-price" class="has-prefix" value="55" min="0" step="0.01">
+            </div>
+          </div>
+          <div class="field">
+            <label for="in-shipping-charged">Shipping Charged to Buyer</label>
+            <div class="input-wrap">
+              <span class="input-prefix">C$</span>
+              <input type="number" id="in-shipping-charged" class="has-prefix" value="7" min="0" step="0.01">
+            </div>
+          </div>
+        </div>
+
+        <div class="section-label">Unit Costs &amp; Acquisition</div>
+        <div class="field-grid">
+          <div class="field">
+            <label for="in-cogs">Product COGS / Materials</label>
+            <div class="input-wrap">
+              <span class="input-prefix">C$</span>
+              <input type="number" id="in-cogs" class="has-prefix" value="16.5" min="0" step="0.01">
+            </div>
+          </div>
+          <div class="field">
+            <label for="in-shipping-cost">Actual Shipping &amp; Packaging</label>
+            <div class="input-wrap">
+              <span class="input-prefix">C$</span>
+              <input type="number" id="in-shipping-cost" class="has-prefix" value="8" min="0" step="0.01">
+            </div>
+          </div>
+          <div class="field">
+            <label for="in-ad-spend">Ad Spend per Order (CPA)</label>
+            <div class="input-wrap">
+              <span class="input-prefix">C$</span>
+              <input type="number" id="in-ad-spend" class="has-prefix" value="4.8" min="0" step="0.01">
+            </div>
+          </div>
+          <div class="field">
+            <label for="in-refund-rate">Refund / Return Reserve</label>
+            <div class="input-wrap">
+              <input type="number" id="in-refund-rate" class="has-suffix" value="2" min="0" max="50" step="0.5">
+              <span class="input-suffix">%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-label">Tax Reserve (GST/HST)</div>
+        <div class="toggle-row">
+          <div class="toggle-info">
+            <span class="toggle-title">Include GST/HST Reserve</span>
+            <span class="toggle-desc">Extracts tax-inclusive GST/HST from gross order revenue</span>
+          </div>
+          <label class="switch" aria-label="Toggle tax reserve">
+            <input type="checkbox" id="in-vat-toggle">
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div id="vat-rate-wrap" class="field" style="margin-top:10px;">
+          <label for="in-vat-rate">GST/HST Rate (%)</label>
+          <div class="input-wrap">
+            <input type="number" id="in-vat-rate" class="has-suffix" value="13" min="0" max="35" step="0.25">
+            <span class="input-suffix">%</span>
+          </div>
+          <span class="field-hint">5% federal GST or 13%-15% provincial HST</span>
+        </div>
+
+        <div class="section-label">Etsy 2026 Options</div>
+<div class="toggle-row">
+  <div class="toggle-info">
+    <span class="toggle-title">Etsy Offsite Ads Fee</span>
+    <span class="toggle-desc">Applies to orders attributed to external Google/social ads</span>
+  </div>
+  <label class="switch" aria-label="Toggle Etsy Offsite Ads">
+    <input type="checkbox" id="in-etsy-offsite">
+    <span class="slider"></span>
+  </label>
+</div>
+<div id="etsy-offsite-rate-wrap" class="field" style="display:none;margin-top:10px;">
+  <label for="in-etsy-offsite-rate">Offsite Ads Rate Tier</label>
+  <select id="in-etsy-offsite-rate">
+    <option value="15" selected>15% Standard (under $10k/yr sales)</option>
+    <option value="12">12% High-Volume (mandatory over $10k/yr)</option>
+  </select>
+</div>
+<div class="toggle-row">
+  <div class="toggle-info">
+    <span class="toggle-title">Currency Conversion Fee (+2.5%)</span>
+    <span class="toggle-desc">Only if listing currency differs from payout bank currency</span>
+  </div>
+  <label class="switch" aria-label="Toggle currency conversion fee">
+    <input type="checkbox" id="in-etsy-fx">
+    <span class="slider"></span>
+  </label>
+</div>
+
+        <div class="action-row">
+          <button type="button" id="btn-copy" class="btn btn-primary">Copy Summary</button>
+          <button type="button" id="btn-reset" class="btn">Reset Defaults</button>
+        </div>
+      </form>
+
+      <div class="results-sticky">
+        <div class="card">
+          <div id="kpi-hero" class="kpi-hero">
+            <div>
+              <div class="kpi-hero-label">Net Profit per Sale</div>
+              <div id="kpi-net-profit" class="kpi-hero-value tabular">-</div>
+            </div>
+            <div class="margin-badge">
+              <div id="kpi-net-margin" class="margin-badge-val tabular">-</div>
+              <div class="margin-badge-lbl">Net Margin</div>
+            </div>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">Total Marketplace Fees</div>
+              <div id="kpi-mkt-fees" class="kpi-tile-val tabular">-</div>
+            </div>
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">Payment Processing</div>
+              <div id="kpi-proc-fees" class="kpi-tile-val tabular">-</div>
+            </div>
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">GST/HST Reserve</div>
+              <div id="kpi-vat-reserve" class="kpi-tile-val tabular">-</div>
+            </div>
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">Break-Even Item Price</div>
+              <div id="kpi-bep-price" class="kpi-tile-val tabular">-</div>
+            </div>
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">Break-Even ROAS (BEP)</div>
+              <div id="kpi-bep-roas" class="kpi-tile-val tabular">-</div>
+            </div>
+            <div class="kpi-tile">
+              <div class="kpi-tile-lbl">Max Allowable CPA</div>
+              <div id="kpi-max-cpa" class="kpi-tile-val tabular">-</div>
+            </div>
+          </div>
+
+          <div class="chart-wrap" aria-label="Revenue breakdown bar chart">
+            <svg id="breakdown-svg" class="chart-svg" viewBox="0 0 1000 28" preserveAspectRatio="none" role="img" aria-label="Visual breakdown of costs, fees, taxes, ads, and net profit"></svg>
+            <div class="chart-legend">
+              <div class="legend-item"><span class="legend-left"><span class="dot dot-cost"></span>COGS &amp; Shipping</span><strong id="leg-cost" class="tabular">-</strong></div>
+              <div class="legend-item"><span class="legend-left"><span class="dot dot-fee"></span>Fees &amp; Processing</span><strong id="leg-fee" class="tabular">-</strong></div>
+              <div class="legend-item"><span class="legend-left"><span class="dot dot-tax"></span>GST/HST Reserve</span><strong id="leg-tax" class="tabular">-</strong></div>
+              <div class="legend-item"><span class="legend-left"><span class="dot dot-ad"></span>Ads &amp; Refunds</span><strong id="leg-ad" class="tabular">-</strong></div>
+              <div class="legend-item"><span class="legend-left"><span class="dot dot-profit"></span>Net Profit</span><strong id="leg-profit" class="tabular">-</strong></div>
+            </div>
+          </div>
+
+          <div class="section-label" style="margin-top:18px;">Line-Item Profit Ledger</div>
+          <table class="ledger">
+            <tbody>
+              <tr><td>Gross Order Revenue (Item + Shipping)</td><td id="led-gross">-</td></tr>
+              <tr><td>GST/HST Reserve</td><td id="led-vat">-</td></tr>
+              <tr class="ledger-sub"><td>Etsy Transaction Fee</td><td id="led-tx">-</td></tr>
+              <tr class="ledger-sub"><td>Listing &amp; Per-Order Fixed Fees</td><td id="led-listing">-</td></tr>
+              
+              
+              <tr class="ledger-sub"><td id="led-addon-lbl">Optional Add-on Fees</td><td id="led-addon">-</td></tr>
+              <tr><td>Payment Processing Fee</td><td id="led-proc">-</td></tr>
+              <tr><td>Product COGS + Actual Shipping</td><td id="led-cogs">-</td></tr>
+              <tr><td>Paid Ad Spend per Order</td><td id="led-ad">-</td></tr>
+              <tr><td>Refund / Return Reserve</td><td id="led-refund">-</td></tr>
+              <tr class="ledger-total"><td>Net Profit per Sale</td><td id="led-net">-</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="cta-card" aria-label="Recommended seller tools">
+  <div class="cta-eyebrow">Go Beyond Single-Order Math</div>
+  <h3 class="cta-title">Price Every Handmade Batch &amp; Material Cost Accurately</h3>
+  <p class="cta-desc">Track raw materials, packaging, batch yield, hourly labor, and Etsy fee tiers across your entire product catalog in one clean toolkit.</p>
+  <div class="cta-actions">
+    <a class="btn btn-primary" href="https://supertymj.gumroad.com/l/batchcraft-pro" target="_blank" rel="noopener noreferrer">Try BatchCraft Pro</a>
+    <a class="btn" href="https://supertymj.gumroad.com/l/sellerprofit-pro" target="_blank" rel="noopener noreferrer">SellerProfit Pro</a>
+  </div>
+</aside>
+      </div>
+    </section>
+
+    <div class="stack-lg">
+      <section class="card">
+        <h2>2026 Etsy Fee &amp; Tax Reference – Canada</h2>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr><th>Fee / Tax Item</th><th>2026 Rate (CAD)</th><th>Notes</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Listing Fee</strong></td><td class="tabular">C$0.28 per item / 4-month renewal</td><td>Global baseline is $0.20 USD</td></tr>
+<tr><td><strong>Transaction Fee</strong></td><td class="tabular">6.5% of order total</td><td>Applies to item price + shipping + gift wrap</td></tr>
+<tr><td><strong>Etsy Payments Processing</strong></td><td class="tabular">3% + C$0.25</td><td>Country-specific domestic rate (2026)</td></tr>
+<tr><td><strong>Regulatory Operating Fee</strong></td><td class="tabular">0%</td><td>None in this market</td></tr>
+<tr><td><strong>Offsite Ads (Optional/Mandatory)</strong></td><td class="tabular">15% (12% over $10k/yr)</td><td>Mandatory above $10k USD trailing 12-mo sales</td></tr>
+<tr><td><strong>Currency Conversion (Optional)</strong></td><td class="tabular">2.5%</td><td>Only if listing currency differs from payout currency</td></tr>
+<tr><td><strong>GST/HST</strong></td><td class="tabular">13% default</td><td>5% federal GST or 13%-15% provincial HST</td></tr>
+
+            </tbody>
+          </table>
+        </div>
+        <div class="note-box">
+          <strong>Tax &amp; Regional Note (CA):</strong> Canada applies a 5% federal GST nationwide, replaced by combined HST in participating provinces (for example, 13% in Ontario and 15% in Atlantic provinces) or paired with PST/QST elsewhere. Edit the rate field to match your primary buyer province (5% GST to 15% HST), and toggle on if your retail price already includes tax.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details class="faq-item"><summary>How are Etsy fees calculated in Canada in 2026?</summary><p>Every sale in Canada combines the $0.20 USD equivalent listing fee (C$0.28), a 6.5% transaction fee on item price plus shipping, and CA Etsy Payments processing of 3% + C$0.25.</p></details>
+<details class="faq-item"><summary>Should I turn on the 15% Offsite Ads toggle?</summary><p>Etsy charges 15% on orders attributed to Offsite Ads (reduced to 12% and mandatory once your shop exceeds $10,000 USD in trailing 12-month sales). Toggle it on to verify that your unit margin stays profitable even on ad-attributed orders.</p></details>
+<details class="faq-item"><summary>How does GST/HST affect my Etsy profit in CAD?</summary><p>Canada applies a 5% federal GST nationwide, replaced by combined HST in participating provinces (for example, 13% in Ontario and 15% in Atlantic provinces) or paired with PST/QST elsewhere. Edit the rate field to match your primary buyer province (5% GST to 15% HST), and toggle on if your retail price already includes tax.</p></details>
+
+        </div>
+      </section>
+
+      <section class="links-grid">
+        <div class="card">
+          <h3>Other Countries for Etsy</h3>
+          <div class="chip-list">
+            <a class="link-chip" href="./etsy-fee-calculator-us.html">Etsy US (USD)</a>
+<a class="link-chip" href="./etsy-fee-calculator-uk.html">Etsy UK (GBP)</a>
+<a class="link-chip" href="./etsy-fee-calculator-au.html">Etsy AU (AUD)</a>
+<a class="link-chip" href="./etsy-fee-calculator-de.html">Etsy DE (EUR)</a>
+<a class="link-chip" href="./etsy-fee-calculator-kr.html">Etsy KR (KRW)</a>
+
+          </div>
+        </div>
+        <div class="card">
+          <h3>Other Platforms in Canada</h3>
+          <div class="chip-list">
+            <a class="link-chip" href="./shopify-fee-calculator-ca.html">Shopify CA</a>
+<a class="link-chip" href="./amazon-fba-fee-calculator-ca.html">Amazon FBA CA</a>
+<a class="link-chip" href="./tiktok-shop-fee-calculator-ca.html">TikTok Shop CA</a>
+<a class="link-chip" href="./ebay-fee-calculator-ca.html">eBay CA</a>
+<a class="link-chip" href="./gumroad-fee-calculator-ca.html">Gumroad CA</a>
+
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><strong>EcomFeeDB</strong> · Global Ecommerce Fee &amp; Profit Modeling Database (Dec 2026)</div>
+      <div class="footer-links">
+        <a href="./index.html">Calculator Hub</a>
+        <a href="./about.html">Methodology &amp; Privacy</a>
+        <a href="./sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+    <p class="footer-disclaimer">
+      <strong>Disclaimer:</strong> EcomFeeDB is an independent, unofficial fee-modeling calculator updated for Dec 2026 schedules. All calculations run entirely locally in your browser with zero cookies, tracking scripts, or server storage. Output figures are informational estimates only and do <strong>not</strong> constitute tax, accounting, financial, or legal advice. Always verify final payouts, VAT/GST thresholds, and category exceptions in your official seller dashboard or with a qualified CPA. Platform names and trademarks belong to their respective owners. AI-assisted portal verified against documented 2026 fee schedules. © 2026 EcomFeeDB.
+    </p>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="./calc.js" defer></script>
+<script type="application/json" id="fee-config">{"pageTitle":"Etsy Fee Calculator (CA)","platform":"etsy","country":"ca","currency":"CAD","symbol":"C$","decimals":2,"txFeePct":6.5,"listingFee":0.28,"orderFixedFee":0,"procFeePct":3,"procFeeFixed":0.25,"regulatoryFeePct":0,"minReferralFee":0,"fbaFuelSurchargePct":0,"monthlyPlanFee":0,"thirdPartyBakedIn":false,"ebayLowOrderThreshold":0,"ebayLowOrderFixed":0,"ebayIntlPct":1.65}</script>
+</body>
+</html>

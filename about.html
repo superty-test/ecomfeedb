@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Methodology, Fee Sources &amp; Disclaimer — EcomFeeDB</title>
+  <meta name="description" content="How EcomFeeDB calculates 2026 ecommerce platform fees, VAT/GST reserves, break-even ROAS, privacy guarantees, AI transparency, and non-tax disclaimer.">
+  <link rel="canonical" href="https://superty-test.github.io/ecomfeedb/about.html">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./index.html">
+      <span class="brand-mark">EF</span>
+      <span>EcomFeeDB</span>
+      <span class="brand-badge">2026</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="./index.html">All 36 Calculators</a>
+      <a class="hide-sm" href="./index.html#compare">Fee Matrix</a>
+      <a href="./about.html">Methodology &amp; Disclaimer</a>
+      <button type="button" id="theme-toggle" class="theme-btn" aria-label="Toggle color theme">Dark Mode</button>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="./index.html">EcomFeeDB</a>
+      <span>/</span>
+      <span aria-current="page">Methodology &amp; Disclaimer</span>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-meta">
+        <span class="pill pill-accent">Last Updated: Dec 2026</span>
+        <span class="pill pill-profit">Zero Cookies · Client-Side Only</span>
+      </div>
+      <h1>Methodology, Privacy &amp; Disclaimer</h1>
+      <p class="lead">Transparent documentation explaining every formula, fee assumption, regional tax rule, and privacy commitment behind EcomFeeDB.</p>
+    </section>
+
+    <div class="stack-lg">
+      <section class="card">
+        <h2>Core Unit-Economics Formulas</h2>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr><th>Metric</th><th>Formula</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Gross Order Revenue (G)</strong></td><td>Item Sale Price + Shipping Charged to Buyer</td></tr>
+              <tr><td><strong>Tax-Inclusive VAT / GST Reserve</strong></td><td>G - (G / (1 + Tax Rate)), when tax toggle is enabled</td></tr>
+              <tr><td><strong>Net Profit per Sale</strong></td><td>G - Tax Reserve - Marketplace Fees - Payment Processing - COGS - Shipping Cost - Ad Spend - Refund Reserve</td></tr>
+              <tr><td><strong>Net Margin %</strong></td><td>(Net Profit / G) x 100</td></tr>
+              <tr><td><strong>Max Allowable CPA</strong></td><td>Net Profit + Ad Spend (pre-ad contribution margin per order)</td></tr>
+              <tr><td><strong>Break-Even ROAS (BEP ROAS)</strong></td><td>G / Max Allowable CPA (requires positive pre-ad contribution)</td></tr>
+              <tr><td><strong>Break-Even Item Price</strong></td><td>(Fixed Costs / (1 - Variable Fee Ratio)) - Shipping Charged</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Data Coverage &amp; Update Date (Dec 2026)</h2>
+        <p style="color:var(--text-muted);margin-top:0;">Phase 1 covers 36 country-specific calculators across 6 platforms (Etsy, Shopify Basic, Amazon FBA, TikTok Shop, eBay, and Gumroad) and 6 markets (United States USD, United Kingdom GBP, Canada CAD, Australia AUD, Germany/EU EUR, and South Korea KRW). Fee schedules were reviewed in <strong>December 2026</strong> against publicly documented seller help pages and regional pricing updates.</p>
+        <p style="color:var(--text-muted);margin-bottom:0;">Where a platform does not operate a domestic local currency service in South Korea (for example, Shopify Payments or Amazon domestic FBA), the KRW calculator explicitly discloses the cross-border/export benchmark used so sellers can model unit economics safely.</p>
+      </section>
+
+      <section class="card">
+        <h2>Privacy: Client-Side Only, Zero Tracking</h2>
+        <p style="color:var(--text-muted);margin:0;">Every calculation runs strictly inside your web browser using local JavaScript. EcomFeeDB sets <strong>zero cookies</strong>, loads <strong>zero third-party analytics or ad trackers</strong>, and never transmits your product costs, prices, or ad budgets to any server. Only your light/dark display preference is stored locally in browser <code>localStorage</code>.</p>
+      </section>
+
+      <section class="card">
+        <h2>AI Transparency &amp; Non-Tax / Non-Legal Disclaimer</h2>
+        <p style="color:var(--text-muted);margin-top:0;">This static portal was engineered with AI-assisted development workflows and programmatically verified for formula invariants, break-even round-trip accuracy, valid JSON-LD markup, and internal link integrity.</p>
+        <p style="color:var(--text-muted);margin-bottom:0;"><strong>Important:</strong> EcomFeeDB is an independent, unofficial modeling utility. It does <strong>not</strong> provide tax, accounting, legal, or financial advice. Marketplace fee tiers, category exceptions, regulatory surcharges, VAT/GST registration thresholds, and foreign-exchange spreads change periodically. Always verify official statements in your seller portal or consult a licensed tax professional. All product names and trademarks are property of their respective owners.</p>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><strong>EcomFeeDB</strong> · Global Ecommerce Fee &amp; Profit Modeling Database (Dec 2026)</div>
+      <div class="footer-links">
+        <a href="./index.html">Calculator Hub</a>
+        <a href="./about.html">Methodology &amp; Privacy</a>
+        <a href="./sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+    <p class="footer-disclaimer">
+      <strong>Disclaimer:</strong> EcomFeeDB is an independent, unofficial fee-modeling calculator updated for Dec 2026 schedules. All calculations run entirely locally in your browser with zero cookies, tracking scripts, or server storage. Output figures are informational estimates only and do <strong>not</strong> constitute tax, accounting, financial, or legal advice. Always verify final payouts, VAT/GST thresholds, and category exceptions in your official seller dashboard or with a qualified CPA. Platform names and trademarks belong to their respective owners. AI-assisted portal verified against documented 2026 fee schedules. © 2026 EcomFeeDB.
+    </p>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="./calc.js" defer></script>
+</body>
+</html>

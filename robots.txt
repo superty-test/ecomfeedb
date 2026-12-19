@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://superty-test.github.io/ecomfeedb/sitemap.xml
